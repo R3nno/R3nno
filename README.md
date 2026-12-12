@@ -1,6 +1,6 @@
 <div align="center">
 
-### Hey, I'm R3nno 👋
+### Hey, I'm R3nno
 
 Building **[CloudLoom](https://github.com/R3nno/CloudLoom)** and larping.
 
