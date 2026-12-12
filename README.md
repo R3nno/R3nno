@@ -1,6 +1,6 @@
 <div align="center">
   
-<img src="./IMG_1693.png" width="100%" />
+<img src="IMG_1693.png" width="100%" />
 
 ### Hey, I'm R3nno 👋
 
