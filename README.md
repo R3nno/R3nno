@@ -1,10 +1,10 @@
 <div align="center">
-  
-<img src="IMG_1693.PNG" width="60%" />
 
 ### Hey, I'm R3nno 👋
 
 Building **[CloudLoom](https://github.com/R3nno/CloudLoom)** and larping.
+
+<img src="IMG_1693.PNG" width="100%" />
 
 </div>
 
