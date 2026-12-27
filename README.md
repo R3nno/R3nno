@@ -8,8 +8,8 @@ Building **[CloudLoom](https://github.com/R3nno/CloudLoom)** and larping.
 
 </div>
 
-[![GitHub](https://img.shields.io/badge/CloudLoom-v0.1.0-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/R3nno/CloudLoom)
-![Profile Views](https://komarev.com/ghpvc/?username=R3nno&style=for-the-badge&color=1f6feb)
+[![GitHub](https://img.shields.io/badge/CloudLoom-v0.5.0-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/R3nno/CloudLoom)
+
 <br />
 
 [![Discord Presence](https://lanyard.cnrad.dev/api/696379302966722630)](https://discord.com/users/696379302966722630)
